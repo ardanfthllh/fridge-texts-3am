@@ -1,7 +1,7 @@
 // The Fridge Texts at 3AM — one dry, slightly needy text from the fridge.
 // The joke leans on the universal mystery Tupperware shoved to the
 // back of the shelf: everyone knows, nobody opens it. Lowercase
-// texting style sells the 3am hour without a timestamp prefix.
+// texting style sells the 3am hour without a timestamp prefix. Guard: one line only.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
